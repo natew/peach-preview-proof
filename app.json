@@ -1,1 +1,8 @@
-{"expo":{"name":"Peach Preview Proof","slug":"peach-preview-proof","version":"1.0.0"}}
+{
+  "expo": {
+    "name": "Island Notebook",
+    "slug": "island-notebook",
+    "version": "1.0.0",
+    "orientation": "portrait"
+  }
+}
