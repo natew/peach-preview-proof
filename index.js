@@ -136,7 +136,7 @@ function Notebook() {
             : tab === 'Explore'
               ? 'Island walks'
               : tab === 'Saved'
-                ? 'Weekend walks'
+                ? 'Walks to revisit'
                 : 'Field journal'}
         </Text>
       </View>
